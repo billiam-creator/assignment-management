@@ -2,6 +2,8 @@ import React from 'react';
 import { BrowserRouter as Router, Route, Routes, Navigate } from 'react-router-dom';
 import RegistrationPage from './components/Auth/RegistrationPage';
 import LoginPage from './components/Auth/LoginPage';
+import ForgotPasswordPage from './components/Auth/ForgotPasswordPage';
+import ResetPasswordPage from './components/Auth/ResetPasswordPage';
 import AdminDashboard from './components/Dashboard/Admin/AdminDashboard';
 import StudentDashboard from './components/Dashboard/Student/StudentDashboard';
 import TeacherDashboard from './components/Dashboard/Teacher/TeacherDashboard';
@@ -24,6 +26,8 @@ function App() {
                     {/* Public Routes */}
                     <Route path="/" element={<LoginPage />} />
                     <Route path="/register" element={<RegistrationPage />} />
+                    <Route path="/forgot-password" element={<ForgotPasswordPage />} />
+                    <Route path="/reset-password/:token" element={<ResetPasswordPage />} />
 
                     {/* Admin Dashboard Routes */}
                     <Route path="/admin/dashboard" element={<AdminDashboard />} />

@@ -82,6 +82,9 @@ const LoginPage = () => {
             <p>
                 Don't have an account? <Link to="/register">Register here</Link>
             </p>
+            <p>
+                <Link to="/forgot-password">Forgot your password?</Link>
+            </p>
             <ToastContainer position="top-right" autoClose={3000} hideProgressBar={false} newestOnTop closeOnClick rtl={false} pauseOnFocusLoss draggable pauseOnHover theme="light" />
         </div>
     );
